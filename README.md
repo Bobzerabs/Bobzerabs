@@ -4,7 +4,7 @@ Estudante de cybersegurança, com atuação em UI design e front-end.
 
 ## Sobre
 
-Estudo cybersegurança e desenvolvo interfaces para a web. No design, priorizo clareza e consistência. No código, organização e atenção à segurança.
+Desenvolvo interfaces para a web priorizando clareza e consistência no design, organização no código e atenção à segurança.
 
 ## Foco
 
