@@ -1,46 +1,46 @@
-# 👋 Olá, eu sou Bob
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/header-mobile.svg">
+  <img src="assets/header.svg" width="100%" alt="Bob: estudante de tecnologia. Cybersegurança, UI, software e soluções criativas.">
+</picture>
 
+## Sobre mim
 
-<div align="center"> 
-  <img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=00AEEF&center=true&vCenter=true&width=600&lines=Technology+Enthusiast;Software+%26+Hardware;Always+Learning"> </div>
+Sou estudante de tecnologia e apaixonado por desenvolvimento, sistemas e interfaces modernas. Gosto de criar projetos personalizados e de transformar problemas do dia a dia em ferramentas que funcionam, cuidando tanto do código quanto do visual.
 
-<br>
+## Áreas de foco
 
-## 👨‍💻 Sobre mim
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/areas-mobile.svg">
+  <img src="assets/areas.svg" width="100%" alt="Cybersegurança (em estudo), UI, software e soluções criativas.">
+</picture>
 
-Sou estudante de tecnologia e apaixonado por desenvolvimento, sistemas e interfaces modernas.
+## Projeto em destaque
 
-buscando evoluir cada vez mais na área de programação e no desenvolvimento de sistemas.
+<a href="https://github.com/Bobzerabs/RELEASES_BOB">
+  <img src="https://raw.githubusercontent.com/Bobzerabs/RELEASES_BOB/main/docs/video/bloom-demo.jpg" width="100%" alt="Bloom: a sua área de trabalho no Windows, viva">
+</a>
 
-Também gosto de criar projetos personalizados, aprender novas tecnologias e desenvolver soluções criativas.
+**Bloom** é um companheiro de área de trabalho para Windows 10 e 11, com ilha, dock, grupos de apps e temas.
+[Baixar o Bloom](https://github.com/Bobzerabs/RELEASES_BOB/releases/latest) | [Ver a demonstração](https://github.com/Bobzerabs/RELEASES_BOB#demo)
 
-<br>
+## Outros projetos
 
-## 🚀 Tecnologias que estou estudando
+| Projeto | O que faz | Feito com |
+|:--|:--|:--|
+| [TubeBatch](https://github.com/Bobzerabs/youtube-batch-downloader) | Baixa vídeos do YouTube em lote no Windows | Python, FastAPI |
+| [System SVG](https://github.com/Bobzerabs/System-SVG) | Corrige SVGs exportadas do Figma | JavaScript |
+| [Save Rodas](https://github.com/Bobzerabs/HS_Save_Wheels) | Mantém a posição das rodas ao sair do veículo no MTA:SA | Lua |
+| [AutoStart](https://github.com/Bobzerabs/HS_AutoStart) | Inicia os resources de um servidor MTA:SA por prioridade | Lua |
 
-<div align="center">
+## Ferramentas
 
-<img src="https://skillicons.dev/icons?i=html,css,python,lua,vscode,github" alt="Tecnologias" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,fastapi,lua,figma,vscode,git,github" alt="HTML, CSS, JavaScript, Python, FastAPI, Lua, Figma, VS Code, Git e GitHub">
 
-</div>
+## Atividade no GitHub
 
-<br>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Bobzerabs&theme=github_dark" width="100%" alt="Contribuições do Bob no último ano">
 
-## 📊 Meu GitHub
-
-<div align="center">
-
-<img 
-  width="100%" 
-  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Bobzerabs&theme=github_dark" 
-  alt="Resumo do GitHub do Bob"
-/>
-
-</div>
-
-
-<div align="center">
-
-### Obrigado por visitar meu perfil! 🚀
-
-</div>
+<p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Bobzerabs&theme=github_dark" width="390" alt="Linguagens por repositório">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Bobzerabs&theme=github_dark&utcOffset=-3" width="390" alt="Commits por horário do dia">
+</p>
