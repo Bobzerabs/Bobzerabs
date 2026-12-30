@@ -1,16 +1,19 @@
 # Bob
 
-Software, interfaces e cybersegurança. Direto do Brasil.
+Estudante de cybersegurança, com atuação em UI design e front-end.
 
-`Cybersegurança` `UI` `Software` `Soluções criativas`
+## Sobre
 
-## Sobre mim
+Estudo cybersegurança e desenvolvo interfaces para a web. No design, priorizo clareza e consistência. No código, organização e atenção à segurança.
 
-Faço software para Windows, interfaces e sistemas para servidores de MTA:SA. Quase tudo começa do mesmo jeito: alguma coisa me irrita, eu vou lá e resolvo.
+## Foco
 
-Capricho no visual tanto quanto no código. Em segurança, meu negócio é descobrir onde as coisas quebram.
+| Área | O que envolve |
+|:--|:--|
+| **Cybersegurança** | Segurança de aplicações web e proteção de dados |
+| **UI design** | Layout, hierarquia visual e protótipos no Figma |
+| **Front-end** | Interfaces responsivas com HTML, CSS e JavaScript |
 
 ## Ferramentas
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,fastapi,lua,figma,vscode,git,github" alt="HTML, CSS, JavaScript, Python, FastAPI, Lua, Figma, VS Code, Git e GitHub">
-
+<img src="https://skillicons.dev/icons?i=html,css,js,python,figma,vscode,git,github" alt="HTML, CSS, JavaScript, Python, Figma, VS Code, Git e GitHub">
