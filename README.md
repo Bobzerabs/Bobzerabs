@@ -1,29 +1,14 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/header-mobile.svg">
-  <img src="assets/header.svg" width="100%" alt="Bob: estudante de tecnologia. Cybersegurança, UI, software e soluções criativas.">
-</picture>
+# Bob
+
+Estudante de tecnologia no Brasil, criando software e interfaces.
+
+`Cybersegurança` `UI` `Software` `Soluções criativas`
 
 ## Sobre mim
 
-Sou estudante de tecnologia e apaixonado por desenvolvimento, sistemas e interfaces modernas. Gosto de criar projetos personalizados e de transformar problemas do dia a dia em ferramentas que funcionam, cuidando tanto do código quanto do visual.
+Sou apaixonado por desenvolvimento, sistemas e interfaces modernas. Gosto de criar projetos personalizados e de transformar problemas do dia a dia em ferramentas que funcionam, cuidando tanto do código quanto do visual. Cybersegurança é uma área que estou estudando.
 
-## Áreas de foco
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/areas-mobile.svg">
-  <img src="assets/areas.svg" width="100%" alt="Cybersegurança (em estudo), UI, software e soluções criativas.">
-</picture>
-
-## Projeto em destaque
-
-<a href="https://github.com/Bobzerabs/RELEASES_BOB">
-  <img src="https://raw.githubusercontent.com/Bobzerabs/RELEASES_BOB/main/docs/video/bloom-demo.jpg" width="100%" alt="Bloom: a sua área de trabalho no Windows, viva">
-</a>
-
-**Bloom** é um companheiro de área de trabalho para Windows 10 e 11, com ilha, dock, grupos de apps e temas.
-[Baixar o Bloom](https://github.com/Bobzerabs/RELEASES_BOB/releases/latest) | [Ver a demonstração](https://github.com/Bobzerabs/RELEASES_BOB#demo)
-
-## Outros projetos
+## Projetos
 
 | Projeto | O que faz | Feito com |
 |:--|:--|:--|
