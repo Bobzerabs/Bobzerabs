@@ -1,12 +1,14 @@
 # Bob
 
-Estudante de tecnologia no Brasil, criando software e interfaces.
+Software, interfaces e cybersegurança. Direto do Brasil.
 
 `Cybersegurança` `UI` `Software` `Soluções criativas`
 
 ## Sobre mim
 
-Sou apaixonado por desenvolvimento, sistemas e interfaces modernas. Gosto de criar projetos personalizados e de transformar problemas do dia a dia em ferramentas que funcionam, cuidando tanto do código quanto do visual. Cybersegurança é uma área que estou estudando.
+Faço software para Windows, interfaces e sistemas para servidores de MTA:SA. Quase tudo começa do mesmo jeito: alguma coisa me irrita, eu vou lá e resolvo.
+
+Capricho no visual tanto quanto no código. Em segurança, meu negócio é descobrir onde as coisas quebram.
 
 ## Ferramentas
 
